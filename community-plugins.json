@@ -73043,5 +73043,12 @@
     "author": "ondreu",
     "description": "An Office-style ribbon: customisable tabs, groups and buttons in two heights, with integrations for Tasks, Markdown Spreadsheets, Templates, Excalidraw and Bases. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "ondreu/ribbon-toolbar"
+  },
+  {
+    "id": "fakecard",
+    "name": "fakecard",
+    "author": "godfatherlg",
+    "description": "Spaced-repetition flashcards built from your notes, stored in their own folder - your notes stay untouched.",
+    "repo": "godfatherlg/fakecard"
   }
 ]
